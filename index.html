@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Lesson Activity</title>
+</head>
+<body>
+    <h1>DOM Manipulation</h1>
+    <br><hr><br>
+
+<!-- I want you to change the text, to Hello {Your name}  and change the font to 30px-->
+<h2>Activity 1: Change Text</h2>
+<h3 id="title">Hello Students!</h3>
+<button id="bt1" >Change Text</button>
+
+<hr>
+
+<!-- I want you to change the background color of the whole page -->
+<h2>Activitiy 2: Change Background Color</h2>
+<button id="bt2">Change Background</button>
+
+<hr>
+
+<!-- When the button is clicked, i want you to show the text if it is hidden and if it not hidden, i want you to show. you basically switching between the two states -->
+<h2>Activity 3: Toggle Show/Hide Text</h2>
+<p id="info">This is some information.</p>
+<button id="bt3" >Show/Hide Text</button>
+
+<hr>
+
+<!-- I want you to change the colors of these headings -->
+<h2>Activity 4: Change Multiple Headings</h2>
+<h1 class="heading" id="h11">Heading 1</h1>
+<h1 class="heading" id="h12">Heading 2</h1>
+<button id="bt4">Change Heading Colors</button>
+
+<hr>
+
+<!-- When increase is clicked, i want the number to increase( 1, 2,3 ,4 and so forth) -->
+ <!--When decrease is clicked, i want the number to decrease(3,2,1,0,-1,-1 and so forth)-->
+<h2>Activity 5: Simple Counter</h2>
+<h3 id="count">0</h3>
+<button id="bt5" >Increase</button>
+<button id="bt6">Decrease</button>
+
+<hr>
+
+<!--i want you to complete this little quiz, when the person has clicked the correct answer, i want you do display correct in the p tag with the id of result and the textx must be green -->
+<!-- if the answer is not correct, then the answer must be incorrect with the text being red and increase the score. the score will either be 1 or -1-->
+ <!-- you can do this in multiple ways, i would suggest looking at if statements as a hint-->
+<h2>Challenging Activity: Mini Quiz</h2>
+
+<h3 id="question">What is the capital of France?</h3>
+
+<button class="answer" id="bt7">Paris</button>
+<button class="answer" id="bt8">London</button>
+<button class="answer" id="bt9">Rome</button>
+
+<p id="result"></p>
+
+<h3>Score: <span id="score">0</span></h3>
+
+<hr>
+<script src="./scripts/main.js"></script>
+
+</body>
+</html>
